@@ -261,3 +261,5 @@ body{font-family:"Avenir Next","Segoe UI",system-ui,sans-serif}
 /* Reframe the original portrait in its circular mask, without altering the photo. */
 .portrait{position:relative;aspect-ratio:1;align-self:start;overflow:hidden;border-radius:50%;box-shadow:0 0 0 6px #ffffffcc,0 8px 24px #16383c13}
 .portrait img{position:absolute;top:0;left:-.91%;width:116.36%;max-width:none;height:auto;aspect-ratio:auto;border-radius:0;box-shadow:none}
+
+#chinese-bio p + p { margin-top: 5px; }
